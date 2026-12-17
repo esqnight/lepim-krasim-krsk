@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лепим — красим · Керамика и живопись в Красноярске</title>
+<meta name="description" content="Творческая мастерская Юлии Юшковой на Высотной. Выберите занятие по лепке, росписи или живописи и посмотрите расписание.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#faf6ec">
+<link rel="icon" href="art/flower.svg"><link rel="preload" as="image" href="art/hero0.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=Onest:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body id="top">
+<header class="wrap"><a class="brand" href="#top"><img src="art/flower.svg" width="46" height="46" alt="">Лепим — красим</a>
+<nav id="menu"><a href="#classes">Мастер-классы</a><a href="#studio">Мастерская</a><a href="#party">Праздники</a><a href="#contacts">Контакты</a></nav>
+<a class="pill outline" href="https://vk.me/lepim_krasim" target="_blank" rel="noopener">Написать в VK <span>↗</span></a>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню">☰</button></header>
+<main>
+<section class="hero wrap">
+<div class="intro"><div class="label"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.8"/></svg>Творческая мастерская · Красноярск</div>
+<h1>Лепим, красим,<br><em>отдыхаем<svg viewBox="0 0 400 30" preserveAspectRatio="none"><path fill="currentColor" d="M3 25Q150 -10 391 10Q409 14 385 16Q155 3 10 29Z"/></svg></em></h1>
+<p>Лепим посуду из глины, расписываем фигурки и рисуем акрилом в мастерской Юлии Юшковой. Можно прийти впервые и с пустыми руками.</p>
+<div class="actions"><a class="pill" href="#classes">Выбрать мастер-класс <span>↘</span></a><a class="under" href="#dates">Расписание</a></div></div>
+<div class="scene">
+<canvas id="paint" width="1000" height="920" aria-hidden="true"></canvas>
+<div class="pair"><img id="pot" src="art/hero0.webp" fetchpriority="high" width="1344" height="1267" alt="Ваза с синими цветами и полосатая кружка"></div>
+<svg class="marks" viewBox="0 0 600 560" fill="none" aria-hidden="true"><path stroke="#ec5029" stroke-width="7" stroke-linecap="round" d="M82 112 50 89m53 3L87 50M74 139l-43-4"/><path fill="#2246bd" d="M460 42Q453 112 517 116Q462 116 453 188Q455 125 393 119Q453 112 460 42M524 151Q527 186 552 186Q526 190 527 219Q524 190 498 188Q523 185 524 151"/><path stroke="#1f211d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M30 303q-8 56 26 59c23 3 10-42-9-13q-19 35 38 53m-18-20 19 20-23 4"/></svg>
+<div class="palette"><b>Смени цвет!</b><div id="colors" class="swatches" aria-label="Цвет цветов на вазе"></div></div>
+</div></section>
+<section class="wrap block" id="classes"><div class="heading"><h2>Мастер-классы</h2><div id="filters"></div></div>
+<div id="grid"></div><p class="note">Занятия 12+ · Возможность оплаты Пушкинской картой проверьте при выборе билета.</p></section>
+<section id="dates" class="wrap block"><div class="panel"><div class="heading"><h2>Ближайшие занятия</h2><b class="hand">на Высотной</b></div>
+<div id="days"></div><div id="slots"></div><p class="note">Время красноярское. Подборка по данным Яндекс Афиши от 17 декабря 2026 года. Наличие мест, цену и площадку «Художественные мастерские» проверьте перед оплатой.</p></div></section>
+<section class="blue" id="sketch"><div class="wrap split">
+<div><div class="label">Онлайн-мастерская</div><h2>Распишите<br>свою тарелку</h2><p>Попробуйте нарисовать узор пальцем или мышью. Сохраните эскиз и покажите мастеру на занятии «Любимая тарелка».</p>
+<div id="inks" class="swatches"></div>
+<div class="tools"><button id="undo">↶ Отменить</button><button id="clear">Очистить</button></div>
+<button class="pill" id="save">Скачать эскиз <span>↓</span></button></div>
+<div class="dish"><canvas id="drawing" width="900" height="900" aria-label="Поле для рисования на тарелке"></canvas></div></div></section>
+<section class="wrap split block" id="studio"><div class="still"><img src="art/vase.webp" loading="lazy" alt="Керамическая ваза с кобальтовой росписью"><b class="hand">Слепи своё счастье сам!</b></div>
+<div><div class="label">О мастерской</div><h2>В гостях у Юлии Юшковой</h2><p>Юлия — художник-керамист. В её мастерской в Красноярске можно заглянуть за кулисы ремесла, слепить первую чашку или выбрать готовую авторскую керамику.</p>
+<p>На занятии вы сами решаете, какой будет ваша вещь. С удобной петелькой для пальца, отпечатком листа на донышке или смешной надписью по краю?</p><a class="under" href="https://vk.com/lepim_krasim" target="_blank" rel="noopener">Посмотреть работы в VK ↗</a></div></section>
+<section class="wrap block"><h2>От кусочка глины до чашки</h2><div class="steps">
+<article><small>01</small><h3>Придумать</h3>Вспомните любимую кружку. Как она лежит в ладонях? Подумайте, что хочется изменить в её форме.</article>
+<article><small>02</small><h3>Слепить</h3>Разомните глину, сформируйте стенки, добавьте ручку. Попробуйте разные фактуры на мягкой поверхности.</article>
+<article><small>03</small><h3>Дождаться обжига</h3>Керамике нужно время на сушку и обжиг. Уточните у мастера, когда можно будет забрать работу.</article></div></section>
+<section class="wrap block" id="party"><div class="panel split"><div><div class="label">Для своей компании</div><h2>Праздник<br>в мастерской</h2><p>Соберитесь за одним столом и сделайте что-то на память друг о друге.</p><b class="hand">У каждого своя чашка!</b></div>
+<form id="request"><label>Повод<select id="occasion"><option>День рождения</option><option>Девичник</option><option>Корпоратив</option><option>Встреча друзей</option></select></label>
+<div class="fields"><label>Гостей<input type="number" value="6" required min="1" max="999" id="people"></label><label>Желаемая дата<input type="date" id="date"></label></div>
+<label>Что хочется попробовать<select id="choice"><option>Лепка из глины</option><option>Роспись фигурок</option><option>Живопись акрилом</option><option>Нужен совет мастера</option></select></label>
+<button class="pill">Подготовить сообщение <span>↗</span></button><small>Отправите сами в VK. Дату и стоимость подтвердит мастер.</small></form></div></section>
+<section class="wrap block faq"><h2>Частые вопросы</h2>
+<details><summary>Я никогда не лепил. Получится?</summary>Можно начать с нуля. На занятии познакомитесь с материалами и попробуете техники ручной лепки с мастером.</details>
+<details><summary>Как записаться на занятие?</summary>Выберите мастер-класс, перейдите на Яндекс Афишу и найдите сеанс на Высотной, 2В/1. Для отдельной группы напишите мастеру в VK.</details>
+<details><summary>Можно оплатить Пушкинской картой?</summary>Да, для части занятий. Проверьте отметку на странице конкретного сеанса в Яндекс Афише.</details>
+<details><summary>Можно ли прийти с ребёнком?</summary>У занятий в подборке возрастная отметка 12+. Для ребят помладше уточните подходящий формат у Юлии до покупки билета.</details>
+<details><summary>Можно купить готовую керамику?</summary>Да, в мастерской есть авторские изделия. Напишите в сообщество, чтобы узнать о наличии и ценах.</details></section>
+</main>
+<footer class="blue" id="contacts"><div class="wrap"><div class="split"><div><h2>До встречи!</h2><p>Красноярск, ул. Высотная, 2В/1<br>Мастерская 3-9</p><a class="pill" href="https://yandex.ru/maps/62/krasnoyarsk/?text=Красноярск%20Высотная%202В%2F1" target="_blank" rel="noopener">Открыть на карте <span>↗</span></a></div>
+<div><a class="phone" href="tel:+79048944541">+7 (904) 894-45-41</a><div class="actions"><a class="under" href="https://vk.me/lepim_krasim">ВКонтакте ↗</a><a class="under" href="https://t.me/master_UUU">Telegram ↗</a></div></div></div>
+<div class="end"><small>Независимый проект о мастерской «Лепим — красим». Изделия на сайте — 3D-иллюстрации. <a href="https://vk.com/lepim_krasim">Официальное сообщество</a></small><a href="#top">Наверх ↑</a></div></div></footer>
+<dialog aria-labelledby="modalTitle"><button class="close" aria-label="Закрыть">×</button><div id="content"></div></dialog>
+</body></html>
